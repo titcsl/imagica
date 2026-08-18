@@ -7,16 +7,6 @@ in `app.py`.
 
 ---
 
-## `GET /`
-
-Serves the frontend (`static/index.html`).
-
-**Request:** none.
-
-**Response:** `text/html`, the demo UI page.
-
----
-
 ## `POST /api/encrypt`
 
 Takes an image, scrambles it with a ChaCha20 keystream, stores the
